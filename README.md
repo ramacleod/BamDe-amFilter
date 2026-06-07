@@ -3,10 +3,10 @@ Code (and working) for filtering aligned reads (in a bam file) based on sequence
 This draws on the approach for strictly filtering contaminated ancient DNA sequences from [Meyer et al. 2016 _Nature_](https://www.nature.com/articles/nature17405).
 
 Usage:
-
-python filter_damage_reads.py \
-        --in_bam input.bam --out_bam out.bam \
-        --n {integer} --stranded {ds|ss} \
-        ( --tax {taxid} --per_contig_mode )  #optional
-
+ ```
+python filter_damage_reads.py 
+        --in_bam input.bam --out_bam out.bam 
+        --n {integer} --stranded {ds|ss} 
+        [ --tax {taxid} --per_contig_mode ]  #optional
+  ```
     
