@@ -5,8 +5,8 @@ This draws on the approach for strictly filtering contaminated ancient DNA seque
 Usage:
 
 python filter_damage_reads.py \
-    --in_bam input.bam --out_bam out.bam \
-    --n {integer} --stranded {ds|ss} \
-    ( --tax {taxid} --per_contig_mode )  #optional
+        --in_bam input.bam --out_bam out.bam \
+        --n {integer} --stranded {ds|ss} \
+        ( --tax {taxid} --per_contig_mode )  #optional
 
     
